@@ -1,0 +1,7 @@
+ ## *SKETCH OF THE MODAL BY THE TEAM MEMBERS* ##
+
+|SNO|NAME |PICTURE|
+|---|-----|-------|
+|1.|SONAL|
+|2.|SAHIL|
+|3.|REVENSIDDESH|
